@@ -16,9 +16,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "0CF6A2F12E940555009D6691"
-               BuildableName = "textcliper.app"
-               BlueprintName = "textcliper"
-               ReferencedContainer = "container:textcliper.xcodeproj">
+               BuildableName = "textclipper.app"
+               BlueprintName = "textclipper"
+               ReferencedContainer = "container:textclipper.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -35,9 +35,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "0CF6A2FE2E940556009D6691"
-               BuildableName = "textcliperTests.xctest"
-               BlueprintName = "textcliperTests"
-               ReferencedContainer = "container:textcliper.xcodeproj">
+               BuildableName = "textclipperTests.xctest"
+               BlueprintName = "textclipperTests"
+               ReferencedContainer = "container:textclipper.xcodeproj">
             </BuildableReference>
          </TestableReference>
          <TestableReference
@@ -45,9 +45,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "0CF6A3082E940556009D6691"
-               BuildableName = "textcliperUITests.xctest"
-               BlueprintName = "textcliperUITests"
-               ReferencedContainer = "container:textcliper.xcodeproj">
+               BuildableName = "textclipperUITests.xctest"
+               BlueprintName = "textclipperUITests"
+               ReferencedContainer = "container:textclipper.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -67,9 +67,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "0CF6A2F12E940555009D6691"
-            BuildableName = "textcliper.app"
-            BlueprintName = "textcliper"
-            ReferencedContainer = "container:textcliper.xcodeproj">
+            BuildableName = "textclipper.app"
+            BlueprintName = "textclipper"
+            ReferencedContainer = "container:textclipper.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -84,9 +84,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "0CF6A2F12E940555009D6691"
-            BuildableName = "textcliper.app"
-            BlueprintName = "textcliper"
-            ReferencedContainer = "container:textcliper.xcodeproj">
+            BuildableName = "textclipper.app"
+            BlueprintName = "textclipper"
+            ReferencedContainer = "container:textclipper.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

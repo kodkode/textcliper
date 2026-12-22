@@ -41,7 +41,7 @@ If you hide the menu bar icon, open TextClipper again from Applications to get b
 ## Build and run
 
 1. Open `textclipper.xcodeproj` in Xcode. Xcode downloads [Sparkle](https://github.com/sparkle-project/Sparkle), the only package the app depends on.
-2. Select the `textclipper` scheme. The shared scheme in the repository, `textcliper`, still uses the project's old name. If `textclipper` is missing, use **Product → Scheme → Manage Schemes → Autocreate Schemes Now**.
+2. Select the `textclipper` scheme.
 3. Under **Signing & Capabilities**, choose your team. If you are not on the original team, you also need your own bundle identifier and iCloud container. The container ID is set in both `textclipper/textclipper.entitlements` and `textclipper/CloudSyncService.swift`.
 4. Press ⌘R. The app has no Dock icon; look for it in the menu bar.
 
