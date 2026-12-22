@@ -31,7 +31,7 @@
 	<key>LSUIElement</key>
 	<true/>
 	<key>NSAccessibilityUsageDescription</key>
-	<string>This app needs accessibility permission to register the global hotkey (⌘⇧8).</string>
+	<string>TextClipper needs Accessibility permission only if you choose a shortcut made of several key presses in a row.</string>
 	<key>NSScreenCaptureUsageDescription</key>
 	<string>This app needs screen recording permission to capture screenshots for text extraction.</string>
 </dict>

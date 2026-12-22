@@ -438,7 +438,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = textclipper/Info.plist;
-				INFOPLIST_KEY_NSAccessibilityUsageDescription = "This app needs accessibility permission to register the global hotkey (⌘⇧8).";
+				INFOPLIST_KEY_NSAccessibilityUsageDescription = "TextClipper needs Accessibility permission only if you choose a shortcut made of several key presses in a row.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSScreenCaptureUsageDescription = "This app needs screen recording permission to capture screenshots for text extraction.";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -490,7 +490,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = textclipper/Info.plist;
-				INFOPLIST_KEY_NSAccessibilityUsageDescription = "This app needs accessibility permission to register the global hotkey (⌘⇧8).";
+				INFOPLIST_KEY_NSAccessibilityUsageDescription = "TextClipper needs Accessibility permission only if you choose a shortcut made of several key presses in a row.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSScreenCaptureUsageDescription = "This app needs screen recording permission to capture screenshots for text extraction.";
 				LD_RUNPATH_SEARCH_PATHS = (

@@ -26,7 +26,7 @@ The app uses a **singleton-based service architecture** where each major functio
 
 3. **HotkeyManager** (textclipper/HotkeyManager.swift) - Global hotkey registration
    - Uses Carbon Event Manager (EventHotKeyRef)
-   - Requires Accessibility permissions
+   - Single-press shortcuts such as ⌘⇧8 need no Accessibility permission; multi-press sequences use NSEvent monitors and do
    - Registers ⌘⇧8 globally across macOS
 
 4. **ClipboardManager** (textclipper/ClipboardManager.swift) - System pasteboard access
@@ -84,7 +84,7 @@ xcodebuild clean -project textclipper.xcodeproj -scheme textclipper
 
 # After installation, grant permissions to "textclipper" (not "Xcode"):
 # - System Settings → Privacy & Security → Screen Recording
-# - System Settings → Privacy & Security → Accessibility
+# - System Settings → Privacy & Security → Accessibility (only for a shortcut of several key presses in a row)
 ```
 
 ### Fresh Installation Simulation (New User Experience)

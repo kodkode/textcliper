@@ -12,4 +12,4 @@ xcodebuild build -project ${APP_NAME}.xcodeproj -scheme ${APP_NAME} -configurati
 echo "🚀 Launching $APP_NAME..."
 open $(find ~/Library/Developer/Xcode/DerivedData -name "${APP_NAME}.app" -path "*/Debug/*" | head -1)
 
-echo "✅ Done! Grant accessibility permission to ${APP_NAME}.app (not Xcode) in System Settings."
+echo "✅ Done! Grant Screen Recording permission to ${APP_NAME}.app (not Xcode) in System Settings."
