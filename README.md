@@ -62,6 +62,7 @@ xcodebuild test -project textclipper.xcodeproj -scheme textclipper -destination 
 | `install_to_applications.sh` | Builds the Release version, replaces the copy in `/Applications` and opens it |
 | `reset_onboarding.sh` | Shows the welcome screens again on the next launch |
 | `reset_for_fresh_install.sh` | Removes the app and its data, including history and API keys. It also resets Screen Recording permission for **every** app on the Mac |
+| `setup_sparkle.sh` | Downloads Sparkle's command-line tools into `sparkle_tools/` (not in git) and checks that this Mac has the update signing key |
 | `create_final_dmg.sh` | Archives, exports and packages the app as a DMG |
 
 ## Project layout
@@ -77,7 +78,6 @@ xcodebuild test -project textclipper.xcodeproj -scheme textclipper -destination 
 | `textclipper/HotkeyManager.swift` | The global shortcut |
 | `textclipper/SparkleService.swift` | App updates |
 | `textclipperTests/`, `textclipperUITests/` | Tests |
-| `sparkle_tools/` | Sparkle's command-line tools for signing updates |
 | `documentation/` | Older notes on the App Store, entitlements and iCloud; some describe earlier versions |
 
 ## Releasing an update

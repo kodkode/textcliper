@@ -19,6 +19,9 @@ DerivedData/
 # macOS
 .DS_Store
 
+# Sparkle tools, downloaded by setup_sparkle.sh
+sparkle_tools/
+
 # Build artifacts
 build_temp/
 *.dmg

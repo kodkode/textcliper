@@ -24,7 +24,7 @@ fi
 # 2. Check for Sparkle tools
 if [ ! -f "$GenerateAppcastTool" ]; then
     echo "⚠️ Sparkle tools not found. Running setup..."
-    ./setup_sparkle.sh
+    ./setup_sparkle.sh || exit 1
 fi
 
 echo "📂 Moving DMG to ${DOWNLOADS_PATH}..."

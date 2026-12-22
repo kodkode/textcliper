@@ -67,6 +67,9 @@ create-dmg \
 # Copy DMG to website downloads folder
 cp TextClipper_Installer.dmg $HOME/textcliper/downloads/
 
+# Download the Sparkle tools if needed and check the signing key
+./setup_sparkle.sh
+
 # Generate appcast.xml using the official Sparkle tool
 ./sparkle_tools/bin/generate_appcast $HOME/textcliper/downloads/
 
